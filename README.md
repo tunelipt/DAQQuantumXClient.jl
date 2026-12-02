@@ -25,9 +25,13 @@ use it on a lab network.
 
 ## Installation
 
+DAQCore is not registered either, and Pkg does not follow the `[sources]` of dependencies, so add
+both:
+
 ```julia
 using Pkg
-Pkg.add(url = "https://github.com/tunelipt/DAQQuantumXClient.jl")
+Pkg.add([PackageSpec(url = "https://github.com/tunelipt/DAQCore.jl"),
+         PackageSpec(url = "https://github.com/tunelipt/DAQQuantumXClient.jl")])
 ```
 
 ## Usage
